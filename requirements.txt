@@ -1,0 +1,13 @@
+numpy
+pandas
+pyarrow
+scipy
+h5py
+scikit-learn
+lightgbm
+xgboost
+PyWavelets
+matplotlib
+torch
+nbformat
+pytest
