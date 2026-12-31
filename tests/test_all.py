@@ -149,3 +149,32 @@ def test_fast_bootstrap_equals_sklearn():
     b = M.PatientBootstrap(y, r.integers(0, 200, 500), 20)
     assert np.allclose(b.draws(p, "roc_auc"), [roc_auc_score(y, p, sample_weight=w) for w in b.w])
     assert np.allclose(b.draws(p, "pr_auc"), [average_precision_score(y, p, sample_weight=w) for w in b.w])
+
+
+def test_segmented_download_resumes(tmp_path):
+    import hashlib
+    import http.server
+    import threading
+    blob, asked = np.random.default_rng(0).bytes(1000), []
+
+    class H(http.server.BaseHTTPRequestHandler):
+        def do_GET(self):
+            a, b = map(int, self.headers["Range"][6:].split("-"))
+            asked.append(a)
+            self.send_response(206)
+            self.send_header("Content-Range", f"bytes {a}-{b}/1000")
+            self.send_header("Content-Length", str(b - a + 1))
+            self.end_headers()
+            self.wfile.write(blob[a:b + 1])
+
+        def log_message(self, *a):
+            pass
+
+    srv = http.server.ThreadingHTTPServer(("127.0.0.1", 0), H)
+    threading.Thread(target=srv.serve_forever, daemon=True).start()
+    (tmp_path / "f.partial").write_bytes(blob[:300] + bytes(700))
+    (tmp_path / "f.segments").write_text("0\n")
+    f = data._fetch(f"http://127.0.0.1:{srv.server_port}/f", tmp_path / "f", hashlib.md5(blob).hexdigest(), seg=300)
+    srv.shutdown()
+    assert f.read_bytes() == blob and sorted(asked) == [0, 300, 600, 900]   # 0 = size probe only
+    assert not list(tmp_path.glob("f.*"))

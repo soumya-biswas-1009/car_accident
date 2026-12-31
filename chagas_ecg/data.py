@@ -3,9 +3,12 @@ import hashlib
 import json
 import logging
 import shutil
+import threading
 import time
+import urllib.error
 import urllib.request
 import zipfile
+from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 
 import h5py
@@ -20,38 +23,82 @@ LABEL_URLS = ["https://moody-challenge.physionet.org/2025/data/code15_chagas_lab
 
 
 # ---------------------------------------------------------------- acquisition
-def _fetch(url, dest, md5=None, tries=6):
-    """Download with resume; verify MD5 when the source publishes one."""
-    dest.parent.mkdir(parents=True, exist_ok=True)
-    tmp = dest.with_name(dest.name + ".partial")
+def _open(url, first=None, last=None):
+    req = urllib.request.Request(url, headers={"User-Agent": "python-urllib"})
+    if first is not None:
+        req.add_header("Range", f"bytes={first}-{last}")
+    return urllib.request.urlopen(req, timeout=60)
+
+
+def _retry(job, what, tries):
     for k in range(tries):
         try:
-            have = tmp.stat().st_size if tmp.exists() else 0
-            req = urllib.request.Request(url, headers={"User-Agent": "python-urllib"})
-            if have:
-                req.add_header("Range", f"bytes={have}-")
-            with urllib.request.urlopen(req, timeout=120) as r:
-                resumed = have and r.status == 206
-                expected = int(r.headers.get("Content-Length") or 0) + (have if resumed else 0)
-                with open(tmp, "ab" if resumed else "wb") as f:
-                    shutil.copyfileobj(r, f, 1 << 22)
-            if expected and tmp.stat().st_size < expected:
-                raise IOError("connection closed early")
-            if md5:
-                h = hashlib.md5()
-                with open(tmp, "rb") as f:
-                    for b in iter(lambda: f.read(1 << 22), b""):
-                        h.update(b)
-                if h.hexdigest() != md5:
-                    tmp.unlink()
-                    raise IOError("MD5 mismatch")
-            tmp.replace(dest)
-            return dest
+            return job()
         except Exception as e:  # noqa: BLE001 - retried, then re-raised
-            log.warning("download attempt %d of %s failed: %s", k + 1, dest.name, e)
             if k == tries - 1:
                 raise
-            time.sleep(min(60, 5 * 2 ** k))
+            wait = min(60, 5 * 2 ** k)
+            if isinstance(e, urllib.error.HTTPError) and (e.headers.get("Retry-After") or "").isdigit():
+                wait = min(300, int(e.headers["Retry-After"]) + 1)
+            log.warning("%s: %s; retry in %d s", what, e, wait)
+            time.sleep(wait)
+
+
+def _fetch(url, dest, md5=None, tries=8, connections=3, seg=64 << 20):
+    """Segmented, resumable download. Zenodo refuses more than about three connections at once."""
+    dest.parent.mkdir(parents=True, exist_ok=True)
+    tmp, done = dest.with_name(dest.name + ".partial"), dest.with_name(dest.name + ".segments")
+
+    def probe():
+        with _open(url, 0, 0) as r:
+            return int(r.headers["Content-Range"].split("/")[-1]) if r.status == 206 else None
+
+    size = _retry(probe, dest.name, tries)
+    if size is None:            # server without range support
+        def whole():
+            with _open(url) as r, open(tmp, "wb") as f:
+                shutil.copyfileobj(r, f, 1 << 22)
+                if f.tell() < int(r.headers.get("Content-Length") or 0):
+                    raise IOError("connection closed early")
+        _retry(whole, dest.name, tries)
+    else:
+        have = set(done.read_text().split()) if done.exists() and tmp.exists() else set()
+        if not have:
+            with open(tmp, "wb") as f:
+                f.truncate(size)
+            done.write_text("")
+        lock = threading.Lock()
+
+        def part(a):
+            b = min(a + seg, size) - 1
+
+            def job():
+                with _open(url, a, b) as r, open(tmp, "r+b") as f:
+                    if r.status != 206:
+                        raise IOError("range request ignored")
+                    f.seek(a)
+                    shutil.copyfileobj(r, f, 1 << 20)
+                    if f.tell() != b + 1:
+                        raise IOError("segment incomplete")
+            _retry(job, f"{dest.name} @{a >> 20} MB", tries)
+            with lock, open(done, "a") as f:
+                f.write(f"{a}\n")
+
+        t = time.time()
+        with ThreadPoolExecutor(connections) as ex:
+            list(ex.map(part, [a for a in range(0, size, seg) if str(a) not in have]))
+        log.info("%s: %.2f GB in %.0f s", dest.name, size / 1e9, time.time() - t)
+    if md5:
+        h = hashlib.md5()
+        with open(tmp, "rb") as f:
+            for b in iter(lambda: f.read(1 << 22), b""):
+                h.update(b)
+        if h.hexdigest() != md5:
+            tmp.unlink(), done.unlink(missing_ok=True)
+            raise IOError(f"MD5 mismatch for {dest.name}; run again")
+    tmp.replace(dest)
+    done.unlink(missing_ok=True)
+    return dest
 
 
 def _zenodo_files(record):
