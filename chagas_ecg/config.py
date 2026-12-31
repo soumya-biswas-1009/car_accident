@@ -30,7 +30,7 @@ class Config:
     # signals
     fs_raw: int = 400
     fs: int = 200           # Nyquist 100 Hz: keeps 60 Hz visible for the artefact study
-    window_s: float = 7.0   # same window for all records: length/padding cannot be a cue
+    window_s: float = 5.0   # same for all records. 7 s would drop 5.3% of SaMi-Trop but 1.0% of CODE-15%
     gain: int = 1000        # same int16 scaling as the official preparation scripts
     max_flat_leads: int = 0
 

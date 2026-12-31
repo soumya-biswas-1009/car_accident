@@ -147,6 +147,8 @@ def experiments(cfg):
         # Control: same weights, randomly re-assigned inside each class. Must be worse than `reliability`.
         "reliability_shuffled": dict(loss="weighted", shuffle=True, seeds=cfg.seeds),
         "reliability_sami": dict(loss="weighted", sami=True, seeds=cfg.seeds),
+        # Published idea (arXiv 2604.09782): target = share of positive labels over the patient's own ECGs.
+        "patient_soft": dict(soft=True, seeds=cfg.seeds),
         "focal": dict(loss="focal", seeds=s0), "gce": dict(loss="gce", seeds=s0),
         "bootstrap": dict(loss="bootstrap", seeds=s0),
         "bce_minimal": dict(prep="minimal", seeds=s0), "bce_noaug": dict(aug=False, seeds=s0),
@@ -185,13 +187,16 @@ def predict(net, data, idx, cfg, prep="filtered", corrupt=None):
     return np.concatenate(out).astype(np.float64)
 
 
-def train_one(cfg, ix, data, W, arch, seed, loss="bce", prep="filtered", aug=True, demo=False, sami=False, shuffle=False):
+def train_one(cfg, ix, data, W, arch, seed, loss="bce", prep="filtered", aug=True, demo=False, sami=False, shuffle=False, soft=False):
     torch.manual_seed(seed)
     rng = np.random.default_rng(seed)
     y = ix.y.to_numpy(np.float32)
     split = ix.split.to_numpy()
     tr, va = np.flatnonzero(split == "train"), np.flatnonzero(split == "val")
-    pos, neg = tr[y[tr] == 1], tr[y[tr] == 0]
+    target = y
+    if soft:     # a patient is in one split only, so this never uses labels from another split
+        target = ix.groupby("patient_id")["y"].transform("mean").to_numpy(np.float32)
+    pos, neg = tr[target[tr] > 0], tr[target[tr] == 0]
     w = W.copy()
     if shuffle:
         w[pos], w[neg] = rng.permutation(w[pos]), rng.permutation(w[neg])
@@ -214,7 +219,7 @@ def train_one(cfg, ix, data, W, arch, seed, loss="bce", prep="filtered", aug=Tru
                 x = augment(x, cfg.fs)
             with torch.autocast(DEVICE.type, enabled=DEVICE.type == "cuda"):
                 z = net(x, d)
-            l = loss_fn(loss, z.float(), torch.from_numpy(y[c]).to(DEVICE), torch.from_numpy(w[c]).to(DEVICE))
+            l = loss_fn(loss, z.float(), torch.from_numpy(target[c]).to(DEVICE), torch.from_numpy(w[c]).to(DEVICE))
             opt.zero_grad(set_to_none=True)
             scaler.scale(l).backward()
             scaler.unscale_(opt)

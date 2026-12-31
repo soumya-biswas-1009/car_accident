@@ -23,3 +23,20 @@ published**. The provisional title must change: "label-reliability-aware" is not
 1. Whether reliability weights carry real information, tested with a shuffled-weight control.
 2. How much of a SaMi-Trop gain is explained by recognising the data source.
 3. Whether a light feature model matches deep models at 5% screening capacity.
+
+## Label audit of the full CODE-15% metadata (executed)
+345,779 recordings and 233,770 patients, equal to the published counts. The official label file covers 343,424 recordings;
+2,355 have no label, of which 1,529 are in parts 16 and 17. There are 6,561 positive recordings.
+
+**1,825 of the 4,444 patients with any positive label also have a negative label on another ECG.**
+
+| Group | Recordings | Mean age | RBBB | AF | Normal ECG |
+|---|---|---|---|---|---|
+| Positive, consistent patient | 3,600 | 58.7 | 20.4% | 5.1% | 16.6% |
+| Positive, contradictory patient | 2,961 | 62.5 | 19.5% | 7.5% | 15.8% |
+| **Negative, contradictory patient** | 3,670 | 64.0 | **17.1%** | 7.0% | 16.1% |
+| Negative, consistent patient | 333,193 | 52.9 | 2.3% | 1.9% | 39.8% |
+
+Negatives of contradictory patients resemble positives, which suggests many are missed positives (infection acquired between
+two ECGs could explain some). Averaging labels per patient is already used in arXiv 2604.09782. This audit itself, and
+evaluating against patient-level instead of recording-level labels, may be a contribution; still to be checked.

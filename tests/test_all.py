@@ -103,7 +103,7 @@ def test_reliability_weights_are_training_only(prepared):
 @pytest.mark.parametrize("arch", ["cnn", "resnet", "inception"])
 def test_network_shapes_and_gradient(arch):
     net = deep.Net(arch, 8, True)
-    z = net(torch.randn(3, 12, 1400), torch.rand(3, 2))
+    z = net(torch.randn(3, 12, 1000), torch.rand(3, 2))
     for k in ("bce", "weighted", "focal", "gce", "bootstrap"):
         deep.loss_fn(k, z, torch.tensor([1., 0., 1.]), torch.ones(3)).backward(retain_graph=True)
     assert z.shape == (3,) and all(torch.isfinite(p.grad).all() for p in net.parameters())

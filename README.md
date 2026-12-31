@@ -22,7 +22,7 @@ Main output: `chagas/results.md`, plus `audit/`, `tables/`, `figures/`, `models/
 | Risk | What the code does |
 |---|---|
 | Patient leakage | Split and fold are hashes of the patient id; exact duplicate signals are excluded and logged |
-| Padding or length as a shortcut | Padding removed, same central 7 s window for every record |
+| Padding or length as a shortcut | Padding removed, same central 5 s window for every record (7 s would exclude 5.3% of SaMi-Trop but 1.0% of CODE-15% part 17) |
 | Mains noise as a shortcut | 0.5-40 Hz band-pass by default; the unfiltered variant is an ablation |
 | Dataset identity learned instead of disease | Primary models train on CODE-15% only; a source probe measures how recognisable the datasets are |
 | Weak CODE-15% labels | Results are described as agreement with self-reported labels |

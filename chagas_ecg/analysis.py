@@ -99,7 +99,7 @@ def run(cfg, ix, F):
     sami.to_csv(T / "samitrop_capture.csv", index=False)
 
     # paired comparisons fixed in advance
-    pairs = [(PROP, BASE), (PROP, CTRL), (SAMI, PROP), (BASE, "ml_lightgbm"), ("ml_lightgbm+demo", "ml_lightgbm")]
+    pairs = [(PROP, BASE), (PROP, CTRL), (SAMI, PROP), ("dl_main_patient_soft", BASE), (BASE, "ml_lightgbm"), ("ml_lightgbm+demo", "ml_lightgbm")]
     cmp = []
     for a, b in pairs:
         if a in draws and b in draws:
