@@ -42,5 +42,6 @@ supported only if it beats both plain BCE *and* the same weights shuffled within
 - The signal unit follows the official Challenge scripts (mV).
 
 ## Status
-Done: pipeline, tests, notebook, first literature notes (`docs/literature_notes.md`).
-Not done: results on real data, the full 25-40 paper review, final title, demo app, thesis, paper, slides, viva questions.
+Done: pipeline, tests, notebook, literature notes (`docs/literature_notes.md`), pilot on 3 of 18 CODE-15% parts
+(`docs/pilot_results/`). The candidate method was **not supported** in the pilot.
+Not done: the full run on all parts, the full 25-40 paper review, final title, demo app, thesis, paper, slides, viva questions.

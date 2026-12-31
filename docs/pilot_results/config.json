@@ -1,0 +1,41 @@
+{
+  "work_dir": "work",
+  "scratch_dir": "work/scratch",
+  "input_dirs": [],
+  "allow_download": true,
+  "parts": [
+    0,
+    1,
+    17
+  ],
+  "seed": 2025,
+  "time_budget_hours": 1.9,
+  "fs_raw": 400,
+  "fs": 200,
+  "window_s": 5.0,
+  "gain": 1000,
+  "max_flat_leads": 0,
+  "test_frac": 0.2,
+  "val_frac": 0.1,
+  "n_folds": 5,
+  "tune_max_records": 60000,
+  "n_estimators": 400,
+  "epochs": 8,
+  "patience": 3,
+  "batch_size": 256,
+  "lr": 0.001,
+  "weight_decay": 0.01,
+  "neg_per_pos": 10,
+  "width": 16,
+  "num_workers": 4,
+  "seeds": [
+    0,
+    1
+  ],
+  "require_gpu": false,
+  "reliability_floor": 0.3,
+  "n_boot": 1000,
+  "capacity": 0.05,
+  "ig_records": 64,
+  "robustness_max_records": 20000
+}

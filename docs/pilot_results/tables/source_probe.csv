@@ -1,0 +1,7 @@
+question,inputs,n,cv_roc_auc
+source: SaMi-Trop vs CODE positives,acquisition signature,2263,0.797744761397468
+source: SaMi-Trop vs CODE positives,60 Hz power only,2263,0.6270652411707076
+source: SaMi-Trop vs CODE positives,band-passed ECG features,2263,0.6384037362198358
+label within CODE-15%,acquisition signature,7183,0.7251306843898697
+label within CODE-15%,60 Hz power only,7183,0.641671493800553
+label within CODE-15%,band-passed ECG features,7183,0.7542769969676999
