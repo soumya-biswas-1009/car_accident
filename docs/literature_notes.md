@@ -1,3 +1,5 @@
+> **Superseded** by [literature_review/literature_review.md](literature_review/literature_review.md). Kept for the label audit.
+
 # Literature notes (start of Phase 1)
 
 Based on search results and abstracts, **not full-text reading**. Check every entry against the paper before citing it.

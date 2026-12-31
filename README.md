@@ -45,3 +45,10 @@ supported only if it beats both plain BCE *and* the same weights shuffled within
 Done: pipeline, tests, notebook, literature notes (`docs/literature_notes.md`), pilot on 3 of 18 CODE-15% parts
 (`docs/pilot_results/`). The candidate method was **not supported** in the pilot.
 Not done: the full run on all parts, the full 25-40 paper review, final title, demo app, thesis, paper, slides, viva questions.
+
+## Literature review
+
+- [Review and research gap analysis](docs/literature_review/literature_review.md) ([PDF](docs/pdf/literature_review.pdf))
+- [Full matrix, 40 works (CSV)](docs/literature_review/literature_matrix.csv)
+
+Rebuild: `pip install markdown && python tools/build_literature_review.py`

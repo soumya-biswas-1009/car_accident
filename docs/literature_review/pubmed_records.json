@@ -1,0 +1,835 @@
+{
+ "42805232": {
+  "title": "Detection of Chagas disease from the ECG: the George B. Moody PhysioNet Challenge 2025.",
+  "authors": [
+   "Reyna MA",
+   "Saghafi S",
+   "Koscova Z",
+   "Weigle A",
+   "Pavlus J",
+   "Elola A",
+   "Seyedi S",
+   "Campbell K",
+   "Li Q",
+   "Barreto SM",
+   "Sabino EC",
+   "Ribeiro AH",
+   "Luiz P Ribeiro A",
+   "Sameni R",
+   "Clifford GD"
+  ],
+  "year": "2026",
+  "journal": "Physiological measurement",
+  "vol": "47",
+  "issue": "10",
+  "pages": null,
+  "doi": "10.1088/1361-6579/aead44",
+  "pmc": "PMC13682419"
+ },
+ "37399207": {
+  "title": "Screening for Chagas disease from the electrocardiogram using a deep neural network.",
+  "authors": [
+   "Jidling C",
+   "Gedon D",
+   "Schön TB",
+   "Oliveira CDL",
+   "Cardoso CS",
+   "Ferreira AM",
+   "Giatti L",
+   "Barreto SM",
+   "Sabino EC",
+   "Ribeiro ALP",
+   "Ribeiro AH"
+  ],
+  "year": "2023",
+  "journal": "PLoS neglected tropical diseases",
+  "vol": "17",
+  "issue": "7",
+  "pages": "e0011118",
+  "doi": "10.1371/journal.pntd.0011118",
+  "pmc": "PMC10361500"
+ },
+ "42576808": {
+  "title": "Opportunistic Screening for Chagas Disease Using an Artificial Intelligence-Enabled ECG: Prospective Evaluation of Feasibility and Diagnostic Accuracy.",
+  "authors": [
+   "Ribeiro ALP",
+   "Cardoso CS",
+   "Taconeli CA",
+   "Di Lorenzo Oliveira C",
+   "Gomes PR",
+   "Oliveira-da Silva LC",
+   "Ferreira AM",
+   "Quintino ND",
+   "Baldoni NR",
+   "Gonçalves ACO",
+   "Vinhal WC",
+   "Cruz DS",
+   "Leite SF",
+   "de Jesus Santos AC",
+   "Silva LA",
+   "Cardoso Medeiros FA",
+   "Mendes MS",
+   "Molina I",
+   "Nunes MCP",
+   "Schön TB",
+   "Ribeiro AH",
+   "Sabino EC"
+  ],
+  "year": "2026",
+  "journal": "Circulation",
+  "vol": "154",
+  "issue": "10",
+  "pages": "879-891",
+  "doi": "10.1161/CIRCULATIONAHA.125.078949",
+  "pmc": "PMC13671664"
+ },
+ "42586153": {
+  "title": "Reliability-aware hierarchical learning for Chagas disease screening from 12-lead ECGs: tackling label uncertainty and class imbalance.",
+  "authors": [
+   "Wen H",
+   "Kang J"
+  ],
+  "year": "2026",
+  "journal": "Physiological measurement",
+  "vol": "47",
+  "issue": "9",
+  "pages": null,
+  "doi": "10.1088/1361-6579/ae98e0",
+  "pmc": null
+ },
+ "43159879": {
+  "title": "Unraveling representational biases and Chagas disease phenotypes in the latent space of an ECG foundation model.",
+  "authors": [
+   "Van Santvliet L",
+   "Nguyen PX",
+   "Vandenberk B",
+   "De Vos M"
+  ],
+  "year": "2026",
+  "journal": "Physiological measurement",
+  "vol": "47",
+  "issue": "12",
+  "pages": null,
+  "doi": "10.1088/1361-6579/aecc92",
+  "pmc": null
+ },
+ "42456743": {
+  "title": "Auxiliary-conditioned cross-attention with physiologically interpretable features for chagas disease detection from 12-lead ECGs.",
+  "authors": [
+   "Im H",
+   "Lee N",
+   "Kang T",
+   "Kim T",
+   "Kim D",
+   "Lee D",
+   "Oh S",
+   "Gong W",
+   "Kwak IY"
+  ],
+  "year": "2026",
+  "journal": "Physiological measurement",
+  "vol": "47",
+  "issue": "7",
+  "pages": null,
+  "doi": "10.1088/1361-6579/ae8b72",
+  "pmc": null
+ },
+ "41759298": {
+  "title": "Automated detection of Chagas disease from ECG signals using wavelet scattering transform and RUSBoost classifier.",
+  "authors": [
+   "Patidar S"
+  ],
+  "year": "2026",
+  "journal": "Physiological measurement",
+  "vol": "47",
+  "issue": "3",
+  "pages": null,
+  "doi": "10.1088/1361-6579/ae4b82",
+  "pmc": null
+ },
+ "42970825": {
+  "title": "Robust detection of Chagas disease via spatio-temporal masked autoencoder.",
+  "authors": [
+   "Zhu Z",
+   "Zhang J",
+   "Xia C",
+   "Qiu S",
+   "Wang J",
+   "Li H",
+   "Wang X",
+   "Xiong X",
+   "Xia P"
+  ],
+  "year": "2026",
+  "journal": "Physiological measurement",
+  "vol": "47",
+  "issue": "11",
+  "pages": null,
+  "doi": "10.1088/1361-6579/aebcbf",
+  "pmc": null
+ },
+ "42467161": {
+  "title": "Multimodal graph learning for chagas disease classification.",
+  "authors": [
+   "Carcedo-Rodríguez G",
+   "Molino-Minero-Re E",
+   "Perez-Gonzalez J",
+   "Hevia-Montiel N"
+  ],
+  "year": "2026",
+  "journal": "Medical & biological engineering & computing",
+  "vol": "64",
+  "issue": "8",
+  "pages": "3181-3198",
+  "doi": "10.1007/s11517-026-03631-y",
+  "pmc": "PMC13633158"
+ },
+ "42484213": {
+  "title": "Artificial Intelligence-Enhanced Electrocardiography Analysis for Diagnosing Chagas Disease.",
+  "authors": [
+   "Fonseca IMG",
+   "Nunes MCP",
+   "Sable C",
+   "Mendoza RF",
+   "Santos FLN",
+   "Gomes PR",
+   "Carvalho APV",
+   "Mendoza BF",
+   "Souza NL",
+   "Barbosa JAA",
+   "Cardoso CS",
+   "Nascimento BR",
+   "Ribeiro ALP"
+  ],
+  "year": "2026",
+  "journal": "Arquivos brasileiros de cardiologia",
+  "vol": "123",
+  "issue": "5",
+  "pages": "e20260032",
+  "doi": "10.36660/abc.20260032",
+  "pmc": null
+ },
+ "34871321": {
+  "title": "Left ventricular systolic dysfunction predicted by artificial intelligence using the electrocardiogram in Chagas disease patients-The SaMi-Trop cohort.",
+  "authors": [
+   "Brito BOF",
+   "Attia ZI",
+   "Martins LNA",
+   "Perel P",
+   "Nunes MCP",
+   "Sabino EC",
+   "Cardoso CS",
+   "Ferreira AM",
+   "Gomes PR",
+   "Luiz Pinho Ribeiro A",
+   "Lopez-Jimenez F"
+  ],
+  "year": "2021",
+  "journal": "PLoS neglected tropical diseases",
+  "vol": "15",
+  "issue": "12",
+  "pages": "e0009974",
+  "doi": "10.1371/journal.pntd.0009974",
+  "pmc": "PMC8675930"
+ },
+ "42489374": {
+  "title": "AI-ECG for Detecting Left Ventricular Systolic Dysfunction in Chagas Disease: Diagnostic and Prognostic Value.",
+  "authors": [
+   "Cardoso CS",
+   "Mangold K",
+   "Padilha da Silva JL",
+   "Di Lorenzo Oliveira C",
+   "Ferreira AM",
+   "Oliveira da Silva LC",
+   "Nunes MDCP",
+   "Vinhal WC",
+   "Gonçalves ACO",
+   "Gomes PR",
+   "Perel P",
+   "Attia IZ",
+   "Sabino EC",
+   "Lopez-Jimenez F",
+   "Ribeiro ALP"
+  ],
+  "year": "2026",
+  "journal": "JACC. Advances",
+  "vol": "5",
+  "issue": "7",
+  "pages": "102878",
+  "doi": "10.1016/j.jacadv.2026.102878",
+  "pmc": "PMC13400128"
+ },
+ "32273514": {
+  "title": "Automatic diagnosis of the 12-lead ECG using a deep neural network.",
+  "authors": [
+   "Ribeiro AH",
+   "Ribeiro MH",
+   "Paixão GMM",
+   "Oliveira DM",
+   "Gomes PR",
+   "Canazart JA",
+   "Ferreira MPS",
+   "Andersson CR",
+   "Macfarlane PW",
+   "Meira W",
+   "Schön TB",
+   "Ribeiro ALP"
+  ],
+  "year": "2020",
+  "journal": "Nature communications",
+  "vol": "11",
+  "issue": "1",
+  "pages": "1760",
+  "doi": "10.1038/s41467-020-15432-4",
+  "pmc": "PMC7145824"
+ },
+ "42185490": {
+  "title": "CODE-II: a large-scale dataset for artificial intelligence in ECG analysis.",
+  "authors": [
+   "Abreu PEOGB",
+   "Paixão GMM",
+   "Li J",
+   "Gomes PR",
+   "Macfarlane PW",
+   "Oliveira ACS",
+   "Carvalho VT",
+   "Schön TB",
+   "Ribeiro ALP",
+   "Ribeiro AH"
+  ],
+  "year": "2026",
+  "journal": "NPJ digital medicine",
+  "vol": "9",
+  "issue": "1",
+  "pages": null,
+  "doi": "10.1038/s41746-026-02704-4",
+  "pmc": "PMC13519028"
+ },
+ "34433816": {
+  "title": "Deep neural network-estimated electrocardiographic age as a mortality predictor.",
+  "authors": [
+   "Lima EM",
+   "Ribeiro AH",
+   "Paixão GMM",
+   "Ribeiro MH",
+   "Pinto-Filho MM",
+   "Gomes PR",
+   "Oliveira DM",
+   "Sabino EC",
+   "Duncan BB",
+   "Giatti L",
+   "Barreto SM",
+   "Meira W",
+   "Schön TB",
+   "Ribeiro ALP"
+  ],
+  "year": "2021",
+  "journal": "Nature communications",
+  "vol": "12",
+  "issue": "1",
+  "pages": "5117",
+  "doi": "10.1038/s41467-021-25351-7",
+  "pmc": "PMC8387361"
+ },
+ "31526573": {
+  "title": "Tele-electrocardiography and bigdata: The CODE (Clinical Outcomes in Digital Electrocardiography) study.",
+  "authors": [
+   "Ribeiro ALP",
+   "Paixão GMM",
+   "Gomes PR",
+   "Ribeiro MH",
+   "Ribeiro AH",
+   "Canazart JA",
+   "Oliveira DM",
+   "Ferreira MP",
+   "Lima EM",
+   "Moraes JL",
+   "Castro N",
+   "Ribeiro LB",
+   "Macfarlane PW"
+  ],
+  "year": "2019",
+  "journal": "Journal of electrocardiology",
+  "vol": "57S",
+  "issue": null,
+  "pages": "S75-S78",
+  "doi": "10.1016/j.jelectrocard.2019.09.008",
+  "pmc": null
+ },
+ "34586309": {
+  "title": "Cohort profile update: the main and new findings from the SaMi-Trop Chagas cohort.",
+  "authors": [
+   "Oliveira CDL",
+   "Cardoso CS",
+   "Baldoni NR",
+   "Natany L",
+   "Ferreira AM",
+   "Oliveira LC",
+   "Nunes MDCP",
+   "Quintino ND",
+   "Bierrenbach AL",
+   "Buss LF",
+   "Haikal DS",
+   "Cunha Neto E",
+   "Ribeiro ALP",
+   "Sabino EC"
+  ],
+  "year": "2021",
+  "journal": "Revista do Instituto de Medicina Tropical de Sao Paulo",
+  "vol": "63",
+  "issue": null,
+  "pages": "e75",
+  "doi": "10.1590/S1678-9946202163075",
+  "pmc": "PMC8494491"
+ },
+ "29897909": {
+  "title": "Electrocardiographic abnormalities in Chagas disease in the general population: A systematic review and meta-analysis.",
+  "authors": [
+   "Rojas LZ",
+   "Glisic M",
+   "Pletsch-Borba L",
+   "Echeverría LE",
+   "Bramer WM",
+   "Bano A",
+   "Stringa N",
+   "Zaciragic A",
+   "Kraja B",
+   "Asllanaj E",
+   "Chowdhury R",
+   "Morillo CA",
+   "Rueda-Ochoa OL",
+   "Franco OH",
+   "Muka T"
+  ],
+  "year": "2018",
+  "journal": "PLoS neglected tropical diseases",
+  "vol": "12",
+  "issue": "6",
+  "pages": "e0006567",
+  "doi": "10.1371/journal.pntd.0006567",
+  "pmc": "PMC5999094"
+ },
+ "37285382": {
+  "title": "The evolution of electrocardiographic abnormalities in the elderly with Chagas disease during 14 years of follow-up: The Bambui Cohort Study of Aging.",
+  "authors": [
+   "Brito BOF",
+   "Lima EM",
+   "Soliman EZ",
+   "Silva EF",
+   "Lima-Costa MF",
+   "Ribeiro ALP"
+  ],
+  "year": "2023",
+  "journal": "PLoS neglected tropical diseases",
+  "vol": "17",
+  "issue": "6",
+  "pages": "e0011419",
+  "doi": "10.1371/journal.pntd.0011419",
+  "pmc": "PMC10281574"
+ },
+ "38814164": {
+  "title": "Deep learning with noisy labels in medical prediction problems: a scoping review.",
+  "authors": [
+   "Wei Y",
+   "Deng Y",
+   "Sun C",
+   "Lin M",
+   "Jiang H",
+   "Peng Y"
+  ],
+  "year": "2024",
+  "journal": "Journal of the American Medical Informatics Association : JAMIA",
+  "vol": "31",
+  "issue": "7",
+  "pages": "1596-1607",
+  "doi": "10.1093/jamia/ocae108",
+  "pmc": "PMC11187424"
+ },
+ "35254993": {
+  "title": "Learning From Noisy Labels With Deep Neural Networks: A Survey.",
+  "authors": [
+   "Song H",
+   "Kim M",
+   "Park D",
+   "Shin Y",
+   "Lee JG"
+  ],
+  "year": "2023",
+  "journal": "IEEE transactions on neural networks and learning systems",
+  "vol": "34",
+  "issue": "11",
+  "pages": "8135-8153",
+  "doi": "10.1109/TNNLS.2022.3152527",
+  "pmc": null
+ },
+ "35970176": {
+  "title": "Label noise and self-learning label correction in cardiac abnormalities classification.",
+  "authors": [
+   "Gallego Vázquez C",
+   "Breuss A",
+   "Gnarra O",
+   "Portmann J",
+   "Madaffari A",
+   "Da Poian G"
+  ],
+  "year": "2022",
+  "journal": "Physiological measurement",
+  "vol": "43",
+  "issue": "9",
+  "pages": null,
+  "doi": "10.1088/1361-6579/ac89cb",
+  "pmc": null
+ },
+ "34891311": {
+  "title": "An Approach for Deep Learning in ECG Classification Tasks in the Presence of Noisy Labels.",
+  "authors": [
+   "Liu X",
+   "Wang H",
+   "Li Z"
+  ],
+  "year": "2021",
+  "journal": "Annual International Conference of the IEEE Engineering in Medicine and Biology Society. IEEE Engineering in Medicine and Biology Society. Annual International Conference",
+  "vol": "2021",
+  "issue": null,
+  "pages": "369-372",
+  "doi": "10.1109/EMBC46164.2021.9630763",
+  "pmc": null
+ },
+ "38224509": {
+  "title": "Confidence Calibration of a Medical Imaging Classification System That is Robust to Label Noise.",
+  "authors": [
+   "Penso C",
+   "Frenkel L",
+   "Goldberger J"
+  ],
+  "year": "2024",
+  "journal": "IEEE transactions on medical imaging",
+  "vol": "43",
+  "issue": "6",
+  "pages": "2050-2060",
+  "doi": "10.1109/TMI.2024.3353762",
+  "pmc": null
+ },
+ "32995822": {
+  "title": "AI for radiographic COVID-19 detection selects shortcuts over signal.",
+  "authors": [
+   "DeGrave AJ",
+   "Janizek JD",
+   "Lee SI"
+  ],
+  "year": "2020",
+  "journal": "medRxiv : the preprint server for health sciences",
+  "vol": null,
+  "issue": null,
+  "pages": null,
+  "doi": "10.1101/2020.09.13.20193565",
+  "pmc": "PMC7523163"
+ },
+ "42484455": {
+  "title": "More than Meets the Eye: Exposure Parameters Cause Shortcut Learning in Radiography Deep Learning Models.",
+  "authors": [
+   "Le Guellec B",
+   "Chassagnon G"
+  ],
+  "year": "2026",
+  "journal": "Radiology. Artificial intelligence",
+  "vol": "8",
+  "issue": "4",
+  "pages": "e260590",
+  "doi": "10.1148/ryai.260590",
+  "pmc": null
+ },
+ "41423667": {
+  "title": "Research on cross-dataset cardiac signal domain generalization and feature interpretability.",
+  "authors": [
+   "Li R",
+   "Aierken Y",
+   "Xu Y",
+   "Liu J",
+   "Tang Y"
+  ],
+  "year": "2025",
+  "journal": "Scientific reports",
+  "vol": "16",
+  "issue": "1",
+  "pages": "3138",
+  "doi": "10.1038/s41598-025-33057-9",
+  "pmc": "PMC12830862"
+ },
+ "37673557": {
+  "title": "Domain randomization using synthetic electrocardiograms for training neural networks.",
+  "authors": [
+   "Kaisti M",
+   "Laitala J",
+   "Wong D",
+   "Airola A"
+  ],
+  "year": "2023",
+  "journal": "Artificial intelligence in medicine",
+  "vol": "143",
+  "issue": null,
+  "pages": "102583",
+  "doi": "10.1016/j.artmed.2023.102583",
+  "pmc": null
+ },
+ "35684694": {
+  "title": "Cost-Sensitive Learning for Anomaly Detection in Imbalanced ECG Data Using Convolutional Neural Networks.",
+  "authors": [
+   "Zubair M",
+   "Yoon C"
+  ],
+  "year": "2022",
+  "journal": "Sensors (Basel, Switzerland)",
+  "vol": "22",
+  "issue": "11",
+  "pages": null,
+  "doi": "10.3390/s22114075",
+  "pmc": "PMC9185309"
+ },
+ "37481514": {
+  "title": "Comparison of discrimination and calibration performance of ECG-based machine learning models for prediction of new-onset atrial fibrillation.",
+  "authors": [
+   "Baj G",
+   "Gandin I",
+   "Scagnetto A",
+   "Bortolussi L",
+   "Cappelletto C",
+   "Di Lenarda A",
+   "Barbati G"
+  ],
+  "year": "2023",
+  "journal": "BMC medical research methodology",
+  "vol": "23",
+  "issue": "1",
+  "pages": "169",
+  "doi": "10.1186/s12874-023-01989-3",
+  "pmc": "PMC10363301"
+ },
+ "36713602": {
+  "title": "Uncertainty estimation for deep learning-based automated analysis of 12-lead electrocardiograms.",
+  "authors": [
+   "Vranken JF",
+   "van de Leur RR",
+   "Gupta DK",
+   "Juarez Orozco LE",
+   "Hassink RJ",
+   "van der Harst P",
+   "Doevendans PA",
+   "Gulshad S",
+   "van Es R"
+  ],
+  "year": "2021",
+  "journal": "European heart journal. Digital health",
+  "vol": "2",
+  "issue": "3",
+  "pages": "401-415",
+  "doi": "10.1093/ehjdh/ztab045",
+  "pmc": "PMC9707930"
+ },
+ "32903191": {
+  "title": "Deep Learning for ECG Analysis: Benchmarks and Insights from PTB-XL.",
+  "authors": [
+   "Strodthoff N",
+   "Wagner P",
+   "Schaeffter T",
+   "Samek W"
+  ],
+  "year": "2021",
+  "journal": "IEEE journal of biomedical and health informatics",
+  "vol": "25",
+  "issue": "5",
+  "pages": "1519-1528",
+  "doi": "10.1109/JBHI.2020.3022989",
+  "pmc": null
+ },
+ "37022038": {
+  "title": "On Merging Feature Engineering and Deep Learning for Diagnosis, Risk Prediction and Age Estimation Based on the 12-Lead ECG.",
+  "authors": [
+   "Zvuloni E",
+   "Read J",
+   "Ribeiro AH",
+   "Ribeiro ALP",
+   "Behar JA"
+  ],
+  "year": "2023",
+  "journal": "IEEE transactions on bio-medical engineering",
+  "vol": "70",
+  "issue": "7",
+  "pages": "2227-2236",
+  "doi": "10.1109/TBME.2023.3239527",
+  "pmc": null
+ },
+ "36611403": {
+  "title": "Interpretable Machine Learning Techniques in ECG-Based Heart Disease Classification: A Systematic Review.",
+  "authors": [
+   "Ayano YM",
+   "Schwenker F",
+   "Dufera BD",
+   "Debelee TG"
+  ],
+  "year": "2022",
+  "journal": "Diagnostics (Basel, Switzerland)",
+  "vol": "13",
+  "issue": "1",
+  "pages": null,
+  "doi": "10.3390/diagnostics13010111",
+  "pmc": "PMC9818170"
+ },
+ "41350577": {
+  "title": "The cost of explainability in artificial intelligence-enhanced electrocardiogram models.",
+  "authors": [
+   "Patlatzoglou K",
+   "Pastika L",
+   "Barker J",
+   "Sieliwonczyk E",
+   "Khattak GR",
+   "Zeidaabadi B",
+   "Ribeiro AH",
+   "Ware JS",
+   "Peters NS",
+   "Ribeiro ALP",
+   "Kramer DB",
+   "Waks JW",
+   "Sau A",
+   "Ng FS"
+  ],
+  "year": "2025",
+  "journal": "NPJ digital medicine",
+  "vol": "8",
+  "issue": "1",
+  "pages": "747",
+  "doi": "10.1038/s41746-025-02122-y",
+  "pmc": "PMC12680752"
+ },
+ "40771651": {
+  "title": "An Electrocardiogram Foundation Model Built on over 10 Million Recordings.",
+  "authors": [
+   "Li J",
+   "Aguirre AD",
+   "Moura V",
+   "Jin J",
+   "Liu C",
+   "Zhong L",
+   "Sun C",
+   "Clifford G",
+   "Westover MB",
+   "Hong S"
+  ],
+  "year": "2025",
+  "journal": "NEJM AI",
+  "vol": "2",
+  "issue": "7",
+  "pages": null,
+  "doi": "10.1056/aioa2401033",
+  "pmc": "PMC12327759"
+ },
+ "41113504": {
+  "title": "ECG-FM: an open electrocardiogram foundation model.",
+  "authors": [
+   "McKeen K",
+   "Masood S",
+   "Toma A",
+   "Rubin B",
+   "Wang B"
+  ],
+  "year": "2025",
+  "journal": "JAMIA open",
+  "vol": "8",
+  "issue": "5",
+  "pages": "ooaf122",
+  "doi": "10.1093/jamiaopen/ooaf122",
+  "pmc": "PMC12530324"
+ },
+ "43224018": {
+  "title": "BenchECG and xECG: a benchmark and baseline for ECG foundation models.",
+  "authors": [
+   "Lunelli R",
+   "Nicolson A",
+   "Pröll SM",
+   "Reinstadler SJ",
+   "Bauer A",
+   "Dlaska C"
+  ],
+  "year": "2026",
+  "journal": "NPJ digital medicine",
+  "vol": "9",
+  "issue": "1",
+  "pages": null,
+  "doi": "10.1038/s41746-026-03196-y",
+  "pmc": "PMC13893723"
+ },
+ "42174902": {
+  "title": "Architecture-Specific Impact of Preprocessing on Machine Learning Models for ECG Classification.",
+  "authors": [
+   "Bickmann L",
+   "Plagwitz L",
+   "Büscher A",
+   "Varghese J"
+  ],
+  "year": "2026",
+  "journal": "Studies in health technology and informatics",
+  "vol": "336",
+  "issue": null,
+  "pages": "529-533",
+  "doi": "10.3233/SHTI260227",
+  "pmc": null
+ },
+ "37203548": {
+  "title": "Benchmarking the Impact of Noise on Deep Learning-Based Classification of Atrial Fibrillation in 12-Lead ECG.",
+  "authors": [
+   "Bender T",
+   "Gemke P",
+   "Idrobo-Avila E",
+   "Dathe H",
+   "Krefting D",
+   "Spicher N"
+  ],
+  "year": "2023",
+  "journal": "Studies in health technology and informatics",
+  "vol": "302",
+  "issue": null,
+  "pages": "977-981",
+  "doi": "10.3233/SHTI230321",
+  "pmc": null
+ },
+ "35978890": {
+  "title": "Lightweight Multireceptive Field CNN for 12-Lead ECG Signal Classification.",
+  "authors": [
+   "Feyisa DW",
+   "Debelee TG",
+   "Ayano YM",
+   "Kebede SR",
+   "Assore TF"
+  ],
+  "year": "2022",
+  "journal": "Computational intelligence and neuroscience",
+  "vol": "2022",
+  "issue": null,
+  "pages": "8413294",
+  "doi": "10.1155/2022/8413294",
+  "pmc": "PMC9377844"
+ },
+ "27147390": {
+  "title": "Longitudinal study of patients with chronic Chagas cardiomyopathy in Brazil (SaMi-Trop project): a cohort profile.",
+  "authors": [
+   "Cardoso CS",
+   "Sabino EC",
+   "Oliveira CD",
+   "de Oliveira LC",
+   "Ferreira AM",
+   "Cunha-Neto E",
+   "Bierrenbach AL",
+   "Ferreira JE",
+   "Haikal DS",
+   "Reingold AL",
+   "Ribeiro AL"
+  ],
+  "year": "2016",
+  "journal": "BMJ open",
+  "vol": "6",
+  "issue": "5",
+  "pages": "e011181",
+  "doi": "10.1136/bmjopen-2016-011181",
+  "pmc": "PMC4861110"
+ }
+}
